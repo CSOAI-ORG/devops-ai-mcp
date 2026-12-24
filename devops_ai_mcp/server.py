@@ -13,7 +13,7 @@ Run:     python server.py
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import re
 from collections import Counter, defaultdict
